@@ -166,6 +166,7 @@ footer .rule{height:1px;background:var(--line);flex:1}
 .config{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:870px;margin:0 auto}
 .config .btn{min-width:236px}
 .switch{display:inline-flex;align-items:center;text-align:left;gap:12px;font-size:16px;cursor:pointer}
+.switch-note{display:block;color:var(--low);font-size:13px;line-height:1.35;margin-top:3px;text-wrap:pretty}
 .switch input{appearance:none;flex:none;margin:0;width:46px;height:27px;border-radius:30px;background:#604571;padding:4px;cursor:pointer}
 .switch input:checked{background:var(--pink)}
 .switch input:before{content:'';display:block;width:19px;height:19px;border-radius:20px;background:#fff2d6;transition:transform .19s var(--ease)}
